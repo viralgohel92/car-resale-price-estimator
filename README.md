@@ -234,8 +234,4 @@ Predicted Price (INR in Lakhs): ₹ 15.57 Lakh
 * Deploy as a web app (Flask or Streamlit)
 * Replace Ridge with Gradient Boosting / XGBoost
 
----
 
-## Author
-
-Machine Learning Portfolio Project
