@@ -1,0 +1,25 @@
+# Python cache
+
+**pycache**/
+*.pyc
+
+# Jupyter notebook checkpoints
+
+.ipynb_checkpoints/
+
+# VS Code settings
+
+.vscode/
+
+# Temporary notebook files
+
+.virtual_documents/
+
+# Trained model files
+
+models/*.pkl
+
+# System files
+
+.DS_Store
+Thumbs.db
